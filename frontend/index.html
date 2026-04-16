@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Feedback Submitter</title>
+    <style>
+      :root { color-scheme: light; font-family: Inter, system-ui, sans-serif; background: #f4faf7; color: #1d2d34; }
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      .app-shell { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+      .card { width: min(540px, 100%); background: white; border-radius: 24px; box-shadow: 0 24px 80px rgba(32, 63, 97, 0.12); padding: 32px; }
+      h1 { margin: 0 0 8px; font-size: 2rem; }
+      p { margin: 0 0 24px; color: #50606d; }
+      .field-label { display: block; margin: 16px 0 8px; font-weight: 600; }
+      .rating-stars { display: flex; gap: 8px; }
+      .star { border: none; background: transparent; font-size: 2rem; cursor: pointer; color: #cbd5db; transition: color 0.2s ease; }
+      .star:hover, .star.selected { color: #ffb703; }
+      textarea { width: 100%; padding: 14px; border: 1px solid #d9e3e8; border-radius: 14px; min-height: 140px; resize: vertical; font: inherit; }
+      .submit-button { margin-top: 22px; width: 100%; padding: 14px 18px; border: none; border-radius: 14px; background: #1374d8; color: white; font-size: 1rem; font-weight: 700; cursor: pointer; }
+      .submit-button:disabled { opacity: 0.7; cursor: not-allowed; }
+      .status-message { margin-top: 18px; padding: 14px 16px; background: #eff7ff; border-left: 4px solid #1374d8; border-radius: 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
